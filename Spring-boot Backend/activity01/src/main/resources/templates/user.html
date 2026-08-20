@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+    <h2>User Profile</h2>
+    <p>Welcome, <strong th:text="${username}">User</strong>!</p>
+    <p>Your User ID is: <strong th:text="${userId}">1</strong></p>
+    
+    <br/>
+    <a href="/api/login">Logout</a>
+</body>
+</html>
