@@ -12,16 +12,18 @@ FLUSH PRIVILEGES;
 ```
 - ###### Configure activity01_db.sql in your MariaDB or MySQL.
   
+#### Run the Spring-boot backend
+```
+cd "Springboot-and-ReactJS\Spring-boot Backend\activity01"
+mvnw.cmd spring-boot:run
+```
+  
 #### Run the ReactJS frontend
 ```
 cd "Springboot-and-ReactJS\ReactJS Frontend"
 npm run dev
 ```
 
-#### Run the Spring-boot backend
-```
-cd "Springboot-and-ReactJS\Spring-boot Backend\activity01"
-mvnw.cmd spring-boot:run
-```
+
 
 
